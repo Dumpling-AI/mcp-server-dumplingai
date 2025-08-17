@@ -2,6 +2,7 @@
 
 A Model Context Protocol (MCP) server implementation that integrates with Dumpling AI for data scraping, content processing, knowledge management, AI agents, and code execution capabilities.
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/Dumpling-AI/mcp-server-dumplingai)](https://archestra.ai/mcp-catalog/dumpling-ai__mcp-server-dumplingai)
 [![smithery badge](https://smithery.ai/badge/@Dumpling-AI/mcp-server-dumplingai)](https://smithery.ai/server/@Dumpling-AI/mcp-server-dumplingai)
 
 ## Features
