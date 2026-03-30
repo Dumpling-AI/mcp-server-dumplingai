@@ -4,6 +4,10 @@ A Model Context Protocol (MCP) server implementation that integrates with Dumpli
 
 [![smithery badge](https://smithery.ai/badge/@Dumpling-AI/mcp-server-dumplingai)](https://smithery.ai/server/@Dumpling-AI/mcp-server-dumplingai)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/dumpling-ai-mcp-server-dumplingai).
+
 ## Features
 
 - Complete integration with all Dumpling AI API endpoints
