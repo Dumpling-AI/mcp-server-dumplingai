@@ -2,7 +2,7 @@
 
 A Model Context Protocol (MCP) server implementation that integrates with Dumpling AI for data scraping, content processing, knowledge management, AI agents, and code execution capabilities.
 
-[![smithery badge](https://smithery.ai/badge/@Dumpling-AI/mcp-server-dumplingai)](https://smithery.ai/server/@Dumpling-AI/mcp-server-dumplingai)
+[![LightNow capabilities](https://lightnow.ai/badge/io.github.dumpling-ai/mcp-server-dumplingai)](https://lightnow.ai/servers/io.github.dumpling-ai/mcp-server-dumplingai)
 
 ## Features
 
